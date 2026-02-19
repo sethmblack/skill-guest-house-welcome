@@ -4,7 +4,7 @@ description: Transform resistance to difficult emotions into acceptance and lear
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.4125
+  version: 1.0.4126
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - guest-house-welcome
